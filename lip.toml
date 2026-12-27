@@ -1,0 +1,16 @@
+format = 4
+id = "github.com/YOURNAME/ReplayTools"
+version = "0.1.0"
+
+[info]
+name = "ReplayTools"
+description = "Replay recorder and ghost playback for Minecraft Bedrock on LeviLauncher."
+tags = ["utility", "visual"]
+
+[[variants.""]]
+side = "client"
+platform = "android-arm64"
+
+[[variants."".assets]]
+type = "mcmod"
+urls = ["https://{{id}}/releases/download/v{{version}}/ReplayTools.mcmod"]
